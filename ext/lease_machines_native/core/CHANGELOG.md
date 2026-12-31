@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/seuros/lease_machines/compare/lease-machines-v0.8.0...lease-machines-v0.8.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a80295f](https://github.com/seuros/lease_machines/commit/a80295f7c6afb7fec6b69c9a3fa75ada81425a6d))
+
 ## [0.8.0](https://github.com/seuros/lease_machines/compare/lease-machines-v0.7.0...lease-machines-v0.8.0) (2026-11-17)
 
 
